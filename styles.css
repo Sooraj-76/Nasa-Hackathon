@@ -1,0 +1,130 @@
+/* === styles.css — Bright & Readable Theme for Person 3 === */
+:root {
+  --deep-space: #050a1e;
+  --aurora: #00ffc6;
+  --sun: #ffd60a;
+  --text: #f2faff;
+  --muted: #cdd8f0;
+  --highlight: #33e6ff;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at 15% 20%, #0c1446 0%, #050a1e 70%, #000 100%);
+  color: var(--text);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+/* === Header & Footer === */
+.header-bg {
+  background: linear-gradient(90deg, rgba(5,15,40,0.95), rgba(10,20,60,0.95));
+  color: var(--text);
+  text-shadow: 0 0 10px rgba(0,255,198,0.4);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.footer-bg {
+  background: rgba(0, 0, 0, 0.5);
+  color: var(--muted);
+  border-top: 1px solid rgba(255,255,255,0.1);
+  text-align: center;
+  text-shadow: 0 0 5px rgba(0,255,198,0.3);
+  padding: 10px 0;
+}
+
+/* === Headings === */
+h1, h2, h3, .display-6 {
+  font-family: 'Orbitron', sans-serif;
+  letter-spacing: 0.6px;
+  color: #e7f7ff;
+  text-shadow: 0 0 12px var(--highlight);
+}
+
+/* === Cards === */
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(0, 255, 179, 0.3);
+  box-shadow: 0 6px 20px rgba(0, 255, 179, 0.15);
+  border-radius: 16px;
+  color: #f5faff;
+}
+
+.card:hover {
+  box-shadow: 0 0 25px rgba(0, 255, 198, 0.4);
+  transform: translateY(-4px);
+}
+
+/* === Buttons === */
+.btn-hero {
+  background: linear-gradient(90deg, var(--aurora), var(--highlight));
+  color: #001a16;
+  font-weight: 700;
+  border-radius: 12px;
+  padding: 12px 22px;
+  border: none;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 12px rgba(0,255,179,0.4);
+}
+
+.btn-hero:hover {
+  transform: scale(1.08);
+  background: linear-gradient(90deg, var(--sun), var(--aurora));
+  color: #000;
+  box-shadow: 0 0 20px rgba(255,255,100,0.6);
+}
+
+/* === Story Card Hover === */
+.story-card {
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.story-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,255,198,0.4);
+}
+
+/* === Story Text === */
+.story-text {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #ffffff;
+  text-shadow: 0 0 8px rgba(0,255,179,0.25);
+  background: rgba(255,255,255,0.03);
+  border-radius: 12px;
+  padding: 15px;
+}
+
+/* === Choice Buttons === */
+.choice-btn {
+  background: linear-gradient(90deg, rgba(0,255,179,0.25), rgba(51,230,255,0.25));
+  border: 2px solid var(--aurora);
+  color: #fdfdfd;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.choice-btn:hover {
+  background: linear-gradient(90deg, var(--highlight), var(--aurora));
+  color: #000;
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(0,255,179,0.6);
+}
+
+/* === Responsive === */
+@media (max-width: 600px) {
+  .btn-hero {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+  .story-text {
+    font-size: 16px;
+  }
+}
